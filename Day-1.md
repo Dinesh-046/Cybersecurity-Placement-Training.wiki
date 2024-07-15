@@ -1,4 +1,4 @@
-Today we learned about how to do xss cross site scripting(in testfire website) attack using "Burpsuite" tool.
+Xss cross site scripting(in testfire website) attack using "Burpsuite" tool.
 
 Step 1: copied the payload code from github.
 Step 2: clone the copied payload in terminal and install it.
@@ -11,3 +11,8 @@ step 8: Now you can see the intercept capture the login request, in the login re
 step 9: Select them all and send to intruder and after sending to intruder add dollar($) symbol to the username and password.
 Step 10: And then load payload that you have cloned from the github.
 Step 11: Start Attack.
+step 12: You can get the result.
+
+
+
+
