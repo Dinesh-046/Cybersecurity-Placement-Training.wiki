@@ -7,7 +7,7 @@ step 4: In burpsuite select proxy option and open the browser named chromium in 
 step 5: search testfire website in the browser.
 step 6: Go to the sign in page and fill the username and password in the field.
 step 7: Start the intercept on and after give login.
-step 8: Now you can see the intercept capture the login request, in the login request you can able to see the username and password in plain text.
+step 8: Now you can see the intercept capture the login request, in the login request you can able to see the username and password.
 step 9: Select them all and send to intruder and after sending to intruder add dollar($) symbol to the username and password.
 Step 10: And then load payload that you have cloned from the github.
 Step 11: Start Attack.
