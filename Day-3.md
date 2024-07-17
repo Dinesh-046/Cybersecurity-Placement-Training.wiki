@@ -41,5 +41,35 @@
 
 ![Screenshot_2024-07-16_03_21_35](https://github.com/user-attachments/assets/116be80f-7520-475d-a34f-d57958a0602f)
 
+11.locate
 
 ![Screenshot_2024-07-17_10_23_36](https://github.com/user-attachments/assets/4ca8e23f-cd13-454a-97a0-f03828072680)
+
+12.&&
+
+![Screenshot_2024-07-17_10_42_40](https://github.com/user-attachments/assets/77e9ae8d-f1f4-4b53-9219-1c175905c803)
+
+13.cat
+
+![Screenshot_2024-07-17_10_47_19](https://github.com/user-attachments/assets/a92297c0-ee15-4318-abb5-53d7254f348b)
+
+
+
+                                          **TBOMB**
+
+step 1: copy tbomb code from github and clone it.
+
+![Screenshot_2024-07-17_10_53_10](https://github.com/user-attachments/assets/014a429f-1416-4a95-b10c-0ef32dd58fff)
+
+step 2: And install it in your system.
+
+![Screenshot_2024-07-16_02_14_11](https://github.com/user-attachments/assets/921551b2-3d8b-4a7d-bfd8-3f13c627d28c)
+
+step 3: Enter information they ask and start sms bomb.
+
+![Screenshot_2024-07-17_11_00_37](https://github.com/user-attachments/assets/4dd8e70d-ad0f-49f8-8aaa-c00fb5f16576)
+
+step 4: Now you can see the result.
+
+![Screenshot_2024-07-17_11_00_59](https://github.com/user-attachments/assets/9e64c353-3eaa-4144-9fd6-8ac31c5e749a)
+
