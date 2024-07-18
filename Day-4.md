@@ -18,6 +18,16 @@ Step 4: Now you can see the steganography image.
 ![Screenshot (43)](https://github.com/user-attachments/assets/ff31126e-6a88-4f00-a4f3-e20cd2691c23)
 
 
+                                             **Steganography in zip file**
+
+
+step 1: put the command in the cmd copy /b car.jpg.steg.zip=output.jpg
+
+![Screenshot (46)](https://github.com/user-attachments/assets/5d2c45ef-276c-4ebc-b6ba-3a372915d48f)
+
+Step 2: Now you can see the steganography image.
+
+![Screenshot (47)](https://github.com/user-attachments/assets/2198104a-711e-4dea-8a7b-7676c64840e2)
 
 
 
