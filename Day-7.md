@@ -45,6 +45,11 @@ Step 1: Open your browser and search for ollama and download and install.
 
 Step 2: And then open your windows command prompt and type "ollama run llama3" to start download ollama.
 
+![Screenshot (149)](https://github.com/user-attachments/assets/961240b1-13a8-464c-a2b1-05a27e154958)
+
+![Screenshot (150)](https://github.com/user-attachments/assets/e410e8e7-6a5a-4ab3-a00c-1326dcae4579)
 
 Step 3: After downloading you can communicate with the ollama offline AI.
+
+![Screenshot (151)](https://github.com/user-attachments/assets/d8c9bf56-dda4-4a8f-8148-2d5c24fa129a)
 
