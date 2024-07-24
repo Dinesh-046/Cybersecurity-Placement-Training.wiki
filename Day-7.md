@@ -3,6 +3,7 @@
 
 Step 1: Open Cisco Packet Tracer tool.
 Step 2: Drag a pc, two server, switch and connect wire.
-Step 3: Assign ip to the pc and servers.
-Step 4: Open server 1 services and click index.html edit option and give h1 as your name.
-Step 5: Now go to server config option and give server 1 ip address in DNS server box, after that click dns option 
+Step 3: Open server 1 services and click index.html edit option and give h1 as your name.
+Step 4: Open server 2 and assign ip and after that go to services and add dns as rathinam.com and give server 1 ip as default gateway and add.
+Step 5: Open Pc, assign ip, server 1 ip as default gateway and server 2 ip as dns server, after that do the same in config.
+Step 6: Finally go to pc web browser and search rathinam.com, now you can see the html page hosted in server 1.
