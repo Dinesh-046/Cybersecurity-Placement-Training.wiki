@@ -1,4 +1,4 @@
-                                                       **Cisco Packet Tracer - DNS**
+                                                    **Simulating DNS IN Cisco Packet Tracer**
 
 
 Step 1: Open Cisco Packet Tracer tool.
