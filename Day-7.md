@@ -32,3 +32,19 @@ Step 6: Finally go to pc web browser and search rathinam.com, now you can see th
 ![Screenshot (141)](https://github.com/user-attachments/assets/32a73b24-e3ba-4de7-a7c7-00105dd5f581)
 
 
+                                                             **Ollama - Offline AI**
+
+
+Step 1: Open your browser and search for ollama and download and install.
+
+![Screenshot (144)](https://github.com/user-attachments/assets/4c0f907e-a4b6-4d93-84a5-12cd9510d37a)
+
+![Screenshot (145)](https://github.com/user-attachments/assets/87af043a-d542-4393-b956-0e5b873ea685)
+
+![Screenshot (146)](https://github.com/user-attachments/assets/418b707c-69f4-4d7e-9423-83f93b209ee7)
+
+Step 2: And then open your windows command prompt and type "ollama run llama3" to start download ollama.
+
+
+Step 3: After downloading you can communicate with the ollama offline AI.
+
