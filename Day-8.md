@@ -16,6 +16,20 @@ Step 3: Finally on DHCP in three pc and three laptops, now you can see the ip al
 
 ![Screenshot (160)](https://github.com/user-attachments/assets/809d8139-62ae-4e15-bfb1-5c8095e1dd9f)
 
+   
 
+                                                            **PICO CTF**
  
+
+Step 1: Open your browser and search for picoctf website and sign up.
+
+![Screenshot (167)](https://github.com/user-attachments/assets/b781ae6b-7a88-4f12-9f4e-4dd6c7be2e91)
+
+![Screenshot (169)](https://github.com/user-attachments/assets/098249a6-c72c-47c5-ab26-3a6321ee28e1)
+
+Step 2: Click web exploitation option and select easy.
+Step 3: Open First challenge webdecode and complete.
+Step 4: Open second challenge unminify and complete.
+
+![Screenshot (165)](https://github.com/user-attachments/assets/059d6697-2d7d-4bc7-ac7c-5c60459a0fbd)
 
