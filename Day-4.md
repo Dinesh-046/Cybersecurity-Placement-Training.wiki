@@ -9,7 +9,7 @@ Step 2: Open command prompt in your windows.
 
 ![Screenshot (42)](https://github.com/user-attachments/assets/dd597d7c-d4b5-43ef-9a40-2b0885c1745c)
 
-Step 3: Go to the directory where you have saved the image and text file and type the command copy /b car.jpg+steg.txt=output.jpg
+Step 3: Go to the directory where you have saved the image and text file and type the command "copy /b car.jpg+steg.txt=output.jpg".
 
 ![Screenshot (44)](https://github.com/user-attachments/assets/25624c88-138d-43ad-ae4c-554c840fc37e)
 
