@@ -28,7 +28,9 @@ Step 1: Open your browser and search for picoctf website and sign up.
 ![Screenshot (169)](https://github.com/user-attachments/assets/098249a6-c72c-47c5-ab26-3a6321ee28e1)
 
 Step 2: Click web exploitation option and select easy.
+
 Step 3: Open First challenge webdecode and complete.
+
 Step 4: Open second challenge unminify and complete.
 
 ![Screenshot (165)](https://github.com/user-attachments/assets/059d6697-2d7d-4bc7-ac7c-5c60459a0fbd)
