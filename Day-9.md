@@ -13,3 +13,14 @@ Step 3: Now open the text file that you have created and see the 1000 combinatio
   
 ![Screenshot at 2024-07-27 10-36-38](https://github.com/user-attachments/assets/8fa6156c-991c-4a12-a04d-0f98d2d3eb10)
 
+
+                                                     **John the Ripper**
+
+
+Step 1: open your terminal and using touch command create a text file and make the text file into a zip file with password protected. 
+Step 2: Next in your terminal run the command "zip2john mv.zip>zip_hash.txt", now you can see a hash file created in your system. 
+Step 3: Finally run the command "john --format=zip zip_hash,txt", now you can see the password that you have assigned to the zip file.
+
+/home/kali/Pictures/Screenshot_2024-07-28_01_53_49.png
+
+/home/kali/Pictures/Screenshot_2024-07-28_01_54_56.png
