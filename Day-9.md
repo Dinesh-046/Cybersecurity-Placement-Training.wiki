@@ -21,6 +21,9 @@ Step 1: open your terminal and using touch command create a text file and make t
 Step 2: Next in your terminal run the command "zip2john mv.zip>zip_hash.txt", now you can see a hash file created in your system. 
 Step 3: Finally run the command "john --format=zip zip_hash,txt", now you can see the password that you have assigned to the zip file.
 
-/home/kali/Pictures/Screenshot_2024-07-28_01_53_49.png
+![image](https://github.com/user-attachments/assets/8d58f459-661c-48f4-b976-1029ccb93603)
 
-/home/kali/Pictures/Screenshot_2024-07-28_01_54_56.png
+![image](https://github.com/user-attachments/assets/accd4b72-f0e1-4ff6-8a62-4ffbd4aca70c)
+
+
+
