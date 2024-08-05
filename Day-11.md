@@ -10,12 +10,9 @@ Step 2: Open another tab in your browser and search for testfire website.
 
 Step 3: Open login page, copy a sql injection code from sql payload list and paste it in the username and password field.
 
-![Screenshot (197)](https://github.com/user-attachments/assets/07aaf918-3412-4494-aff3-
-c131549840fb)
+![Screenshot (200)](https://github.com/user-attachments/assets/80d604fc-513c-475d-8710-430f37eace21)
 
 Step 4: Finally you can by pass the admin login field. 
-
-![Screenshot (200)](https://github.com/user-attachments/assets/80d604fc-513c-475d-8710-430f37eace21)
 
 ![Screenshot (199)](https://github.com/user-attachments/assets/c6c9ff34-4b2c-47ad-9a2d-2aed0fa4888f)
 
