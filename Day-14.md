@@ -23,6 +23,34 @@ Step 4: Now you can get the information about the instagram id.
 
 
 
+                                               **CAMPHISH**
+
+
+Step 1: Open github in your browser and copy code for camphish and clone it using "git clone" command in your linux terminal.
+
+Step 2: After cloning go to the directory "CamPhish", now using this command "bash camphish.sh" open the camphish tool.
+
+![Screenshot_2024-08-12_05_01_21](https://github.com/user-attachments/assets/2157863d-056d-4501-9a3a-1049d11cd372)
+
+![Screenshot_2024-08-12_05_04_18](https://github.com/user-attachments/assets/a0982c39-00b5-4385-8fc1-62ea2c6f483a)
+
+Step 3: Now select the tunnel server, after choose the template as youtube, after that give the youtube video watch id and lastly give the subdomain as no.
+
+![Screenshot_2024-08-12_05_11_52](https://github.com/user-attachments/assets/f1a298dc-adac-456f-9eae-e06872de54b9)
+
+Step 4: And finally copy the generated link and share to your friends or anyone you need and now you can get the images of the person whoever touches the link.
+
+![Screenshot_2024-08-12_05_24_36](https://github.com/user-attachments/assets/4da231e1-5cf7-49d3-afef-52fd5172627d)
+
+![Screenshot_2024-08-12_05_24_28](https://github.com/user-attachments/assets/ec6abd16-cc55-4508-9cf1-37210dd5a2b9)
+
+
+
+                                        **IG MAIL EXTRACTOR**
+
+  
+
+
 
 
 
